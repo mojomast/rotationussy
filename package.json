@@ -1,0 +1,46 @@
+{
+  "name": "rotation-agronomy-planner",
+  "displayName": "Rotation Agronomy Planner",
+  "description": "Nim tournament slot metadata preserved; VS Code extension implemented in TypeScript for agronomic business rotation planning.",
+  "version": "0.1.0",
+  "publisher": "mojomast",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:rotation.openPlanner",
+    "onCommand:rotation.analyzeSample",
+    "onCommand:rotation.exportPlan"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "rotation.openPlanner",
+        "title": "Rotation: Open Planner"
+      },
+      {
+        "command": "rotation.analyzeSample",
+        "title": "Rotation: Analyze Sample Farm"
+      },
+      {
+        "command": "rotation.exportPlan",
+        "title": "Rotation: Export Plan"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "test": "npm run compile && mocha \"out/test/**/*.test.js\""
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "@types/mocha": "^10.0.0",
+    "mocha": "^10.0.0",
+    "typescript": "^5.3.0"
+  }
+}
